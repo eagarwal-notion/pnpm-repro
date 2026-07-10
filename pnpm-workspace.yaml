@@ -1,0 +1,9 @@
+packages:
+  - packages/*
+
+overrides:
+  "a": "workspace:*"
+  "b": "workspace:*"
+
+optimisticRepeatInstall: true
+trustLockfile: true
