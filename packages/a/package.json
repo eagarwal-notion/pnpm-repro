@@ -8,7 +8,7 @@
   },
   "keywords": [],
   "dependencies": {
-    "b": "file:../b"
+    "b": "workspace:*"
   },
   "author": "",
   "license": "ISC"
